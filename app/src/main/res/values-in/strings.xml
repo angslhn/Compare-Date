@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="text_information">Hasil perbandingan antara tanggal pertama dan tanggal kedua ialah</string>
+    <string name="text_difference">Tahun,Bulan,Hari</string>
+    <string name="label_input_first_date">Tanggal Pertama</string>
+    <string name="label_input_second_date">Tanggal Kedua</string>
+    <string name="label_button_compare">Bandingkan</string>
+    <string name="label_button_reset">Atur Ulang</string>
+    <string name="text_hint_input_date">Anda dapat memasukkan kedua tanggal dengan format DD-MM-YYYY, contohnya: 03-09-2004.</string>
+</resources>

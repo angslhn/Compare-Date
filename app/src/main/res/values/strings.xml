@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name" translatable="false">Compare Date</string>
+    <string name="text_information">The result of the comparison between the first date and the second date is</string>
+    <string name="text_difference">Year,Month,Day</string>
+    <string name="label_input_first_date">First Date</string>
+    <string name="label_input_second_date">Second Date</string>
+    <string name="label_button_compare">Compare</string>
+    <string name="label_button_reset">Reset</string>
+    <string name="text_hint_input_date">You can enter both dates in DD-MM-YYYY format, for example: 03-09-2004.</string>
+</resources>
